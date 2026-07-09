@@ -224,10 +224,9 @@ python -m src.evaluate --show-examples 3
 [ 37, 138]]
 ```
 
-<p align="center">
-  <img src="figures/metrics_overview.png" alt="指标对比图" width="48%">
-  <img src="figures/confusion_matrices.png" alt="混淆矩阵对比图" width="48%">
-</p>
+![指标对比图](figures/metrics_overview.png)
+
+![混淆矩阵对比图](figures/confusion_matrices.png)
 
 ## 备选高召回方案
 
@@ -283,14 +282,11 @@ http://127.0.0.1:8000
 
 页面支持选择默认主模型 `RumourDetectClass` 或备选增强模型 `FinalRumourDetectClass`，并展示标签、谣言概率、来源和中文判断依据。该演示只调用本地模型；学校 API 解释增强仍通过命令行模块单独运行。
 
-<p align="center">
-  <img src="figures/demo_nonrumor_sample.png" alt="非谣言样例" width="48%">
-  <img src="figures/demo_rumor_sample.png" alt="主模型谣言样例" width="48%">
-</p>
+![非谣言样例](figures/demo_nonrumor_sample.png)
 
-<p align="center">
-  <img src="figures/demo_rule_enhanced.png" alt="规则增强样例" width="72%">
-</p>
+![主模型谣言样例](figures/demo_rumor_sample.png)
+
+![规则增强样例](figures/demo_rule_enhanced.png)
 
 ## LLM 增强模式
 
